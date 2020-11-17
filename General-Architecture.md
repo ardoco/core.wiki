@@ -1,4 +1,4 @@
-As described in the [Overview](https://github.com/ArDoCo/Core/wiki/Overview) every stage of the approach is represented by a different component. 
+As described in the [Overview](https://github.com/ArDoCo/Core/wiki/Overview), every stage of the approach is represented by a different component. 
 In this section of the wiki, the common principles of these parts are described.
 
 A commonality between all of these stages is that they are PARSE agents (except for the Model Extractor). Thereby, all agents have access to the PARSE graph (the textual resource). Moreover, agents always have a state. The state of the agent is firstly filled with the results of the analyzers and solvers of the agent. For these changes, the states operate as blackboards that can be read and written by analyzers and solvers. Furthermore, later agents can have access to the state and can change the entries in it. 
