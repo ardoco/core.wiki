@@ -1,6 +1,6 @@
 ### General Information
 * [Overview](https://github.com/ArDoCo/Core/wiki/Overview)
-* [General Architecture](https://github.com/ArDoCo/Core/wiki/GeneralArchitecture)
+* [General Architecture](https://github.com/ArDoCo/Core/wiki/General-Architecture)
 * [Setup](https://github.com/ArDoCo/Core/wiki/Setup)
 
 ### Detailed Information
