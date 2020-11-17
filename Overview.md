@@ -1,5 +1,3 @@
-# Overview
-
 The project is divided into multiple parts. These parts can be seen as a pipeline:
 
 [<img src="https://github.com/ArDoCo/Core/wiki/pipeline.png" alt="drawing" width="900"/>](https://github.com/ArDoCo/Core/wiki/pipeline.png)
