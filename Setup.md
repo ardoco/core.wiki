@@ -9,3 +9,5 @@ If you run the Core, all pipeline stages are executed.
 The results that should be printed can be specified in the [FilesWriter](https://github.com/ArDoCo/Core/blob/63442034f6fadd34afc8ad36e79322c0acc7cd5a/src/main/java/modelconnector/helpers/FilesWriter.java#L34) and in [run()](https://github.com/ArDoCo/Core/blob/main/src/main/java/modelconnector/Starter.java#L66).
 
 The output file is specified in the [config file](https://github.com/ArDoCo/Core/blob/main/src/main/resources/config.properties#L5).
+
+If you develop the project please use the [formatter](https://github.com/ArDoCo/Core/wiki/formatter.xml)
