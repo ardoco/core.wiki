@@ -10,4 +10,3 @@ The results that should be printed can be specified in the [FilesWriter](https:/
 
 The output file is specified in the [config file](https://github.com/ArDoCo/Core/blob/main/src/main/resources/config.properties#L5).
 
-If you develop the project please use the [formatter](https://github.com/ArDoCo/Core/wiki/formatter.xml)
