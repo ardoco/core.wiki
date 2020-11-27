@@ -10,12 +10,14 @@ The results that should be printed can be specified in the [FilesWriter](https:/
 
 The output file is specified in the [config file](https://github.com/ArDoCo/Core/blob/main/src/main/resources/config.properties#L5).
 
+## Formatter
+
+Please use the provided [formatter](https://github.com/ArDoCo/Core/blob/main/formatter.xml).
 
 ## Save Actions
 
 Go to your Eclipse Workspace folder and change the file `.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.jdt.ui.prefs`.
-First, make sure that `editor_save_participant_org.eclipse.jdt.ui.postsavelistener.cleanup` is set to true.
-Then, exchange all the `sp_cleanup` properties to the following:
+There exchange all the `sp_cleanup.` properties to the following:
 
 ```
 sp_cleanup.add_default_serial_version_id=true
