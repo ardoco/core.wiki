@@ -1,13 +1,14 @@
 ### General Information
-* [Overview](https://github.com/ArDoCo/Core/wiki/Overview)
-* [General Architecture](https://github.com/ArDoCo/Core/wiki/General-Architecture)
-* [Setup](https://github.com/ArDoCo/Core/wiki/Setup)
+* [Overview](../Overview)
+* [General Architecture](../General-Architecture)
+* [Setup](../Setup)
+* [Development](../Development)
 
 ### Detailed Information
-* [Text Extraction](https://github.com/ArDoCo/Core/wiki/Text-Extraction)
-* [Model Extraction](https://github.com/ArDoCo/Core/wiki/Model-Extraction)  
-* [Recommendation Generation](https://github.com/ArDoCo/Core/wiki/Recommendation-Generation)
-* [Connection Generation](https://github.com/ArDoCo/Core/wiki/Connection-Generation)
+* [Text Extraction](../Text-Extraction)
+* [Model Extraction](../Model-Extraction)  
+* [Recommendation Generation](../Recommendation-Generation)
+* [Connection Generation](../Connection-Generation)
 
 ### More Detailed Information
 * [Sophie Schulz' Master Thesis](https://publikationen.bibliothek.kit.edu/1000126194)
