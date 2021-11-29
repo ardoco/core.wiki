@@ -1,4 +1,4 @@
-WARNING: The information in this wiki describe an early version of the framework. The general information and ideas are still present, but the framework did change quite a lot. Therefore, a lot of the information is outdated right now.
+**WARNING**: The information in this wiki describe an early version of the framework. The general information and ideas are still present, but the framework did change quite a lot. Therefore, a lot of the information is outdated right now.
 
 ### General Information
 * [Overview](./Overview)
