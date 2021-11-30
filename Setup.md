@@ -17,6 +17,8 @@ If you want to develop at this project, make sure to set the following to ensure
 
 Please use the provided [formatter](https://github.com/ArDoCo/Core/blob/main/formatter.xml).
 
+Additionally, make use of the spotless-plugin for maven to format your code. You can run it via `mvn spotless:apply` ([more info](https://github.com/diffplug/spotless/tree/main/plugin-maven)).
+
 ## Save Actions
 
 Go to your Eclipse Workspace folder and change the file `.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.jdt.ui.prefs`.
