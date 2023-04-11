@@ -1,1 +1,0 @@
-**WARNING**: The information in this wiki is deprecated. You'll find our documentation on: https://ardoco.github.io/Core/
